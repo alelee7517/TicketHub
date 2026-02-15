@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Alexandria Lee - Ticket Hub</string>
+    <string name="txtTitle">Concert Ticket Hub</string>
+    <string name="img_description">Ticket Image</string>
+    <string name="btn_cost">Calculate Cost</string>
+    <string name="hint">Number of Tickets</string>
+    <string name="txt_totalCost">Total Cost</string>
+    <string-array name="events_array">
+        <item>Pop Music Festival - $49.99</item>
+        <item>Jazz Music Festival - $45.99</item>
+        <item>Country Music Festival - $42.99</item>
+    </string-array>
+</resources>
